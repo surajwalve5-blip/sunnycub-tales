@@ -1,0 +1,15 @@
+# Secrets & OAuth tokens — NEVER commit!
+credentials/
+*.secret*.json
+token.json
+client_secrets.json
+
+# Generated heavy media
+episodes/*/*.mp4
+episodes/*/*.wav
+episodes/*/*.mp3
+episodes/*/preview_*.png
+episodes/*/*.png
+__pycache__/
+*.pyc
+.DS_Store

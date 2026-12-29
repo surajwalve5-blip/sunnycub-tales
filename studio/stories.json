@@ -1,0 +1,201 @@
+{
+  "ep02_magic_words_please_thank_you": {
+    "title": "The Magic Words: Please & Thank You! | SunnyCub Tales Story for Kids (Ages 2-6)",
+    "badge": "MAGIC WORDS!",
+    "line1": "PLEASE &",
+    "line2": "THANK YOU!",
+    "description": "Sunny wants to reach the yummiest red apples on the tall meadow tree—until Pip and Clover teach him the two happiest magic words in the world: PLEASE and THANK YOU!\n\nJoin Sunny, Pip, Clover, and Rusty in this cheerful animated manners story for toddlers and preschoolers (ages 2-6).\n\nMoral: Kind words make every friend smile!\n\n#KidsStories #GoodManners #PleaseAndThankYou #SunnyCubTales #PreschoolLearning",
+    "tags": ["magic words for kids", "please and thank you", "good manners story", "kids stories", "moral story for kids", "preschool learning", "toddler manners", "SunnyCub Tales", "made for kids"],
+    "scenes": [
+      {"type": "intro", "voice": "narrator", "spoken": "Welcome to SunnyCub Tales! Today's story is: The Magic Words, Please and Thank You!", "sub": "The Magic Words: Please & Thank You!"},
+      {"type": "bedroom", "voice": "narrator", "spoken": "One bright morning, Sunny Bear woke up excited for a sunny adventure with his best friends.", "sub": "Sunny woke up ready for a big sunny adventure!"},
+      {"type": "meadow_walk", "voice": "sunny", "spoken": "Ooh, look at those shiny berries! Clover, give me the basket right now!", "sub": "Sunny: \"Give me the basket right now!\""},
+      {"type": "shy_talk", "voice": "narrator", "spoken": "Clover's bunny ears drooped. Pip whispered gently: Sunny, try using a magic word! Asking nicely makes everyone happy.", "sub": "Pip whispered: \"Try using a magic word, Sunny!\""},
+      {"type": "heart_idea", "voice": "sunny", "spoken": "Oh! Clover, could you please share the basket with me?", "sub": "Sunny: \"Clover, PLEASE share the basket?\""},
+      {"type": "picnic", "voice": "narrator", "spoken": "Clover beamed with a giant smile and hopped right over! Sunny cheered: Thank you so much, Clover! Rusty smiled too.", "sub": "Thank you makes every friend smile!"},
+      {"type": "banner_words", "voice": "narrator", "spoken": "Can you say the magic words with Sunny? Please! And Thank you! Great job, little friend!", "sub": "Say it together: PLEASE and THANK YOU!"},
+      {"type": "outro", "voice": "narrator", "spoken": "Kind words are real magic! Subscribe for a new SunnyCub tale tomorrow. Bye-bye!", "sub": "Kind words are real magic! Bye-bye!"}
+    ]
+  },
+  "ep03_count_the_rainbow_berries": {
+    "title": "Count 1 to 10 with Sunny & Pip! | Fun Learning Story for Toddlers (Ages 2-5)",
+    "badge": "COUNT 1 TO 10!",
+    "line1": "COUNT",
+    "line2": "1 TO 10!",
+    "description": "Count from 1 all the way to 10 with Sunny the little bear, Pip the bluebird, Clover the bunny, and Rusty the fox! Spot sparkling meadow berries and colorful bubbles together.\n\nA joyful early-learning counting story designed for toddlers and preschoolers (ages 2-5).\n\n#CountingForKids #LearnToCount #Numbers1To10 #SunnyCubTales #ToddlerLearning",
+    "tags": ["count 1 to 10", "learn numbers", "counting for toddlers", "preschool math", "kids learning video", "SunnyCub Tales", "made for kids"],
+    "scenes": [
+      {"type": "intro", "voice": "narrator", "spoken": "Welcome to SunnyCub Tales! Let's count from one to ten with Sunny and Pip!", "sub": "Count 1 to 10 with Sunny & Pip!"},
+      {"type": "count_1_5", "voice": "narrator", "spoken": "Let's count the floating rainbow bubbles together! One! Two! Three! Four! Five! Yay, wonderful counting!", "sub": "1  •  2  •  3  •  4  •  5 !"},
+      {"type": "sunny_cheer", "voice": "sunny", "spoken": "Hooray! Now let's count all the way to ten together!", "sub": "Sunny: \"Let's count all the way to 10!\""},
+      {"type": "count_6_10", "voice": "narrator", "spoken": "Keep going, little friend! Six! Seven! Eight! Nine! Ten! Ten bright sparkling bubbles dancing in the sunny sky!", "sub": "6  •  7  •  8  •  9  •  10 !"},
+      {"type": "picnic", "voice": "narrator", "spoken": "Sunny, Pip, Clover, and Rusty celebrated with ten sweet strawberries on their picnic blanket!", "sub": "Hooray! We counted all the way to 10!"},
+      {"type": "outro", "voice": "narrator", "spoken": "You are a counting superstar! Subscribe for a new SunnyCub learning tale tomorrow. Bye-bye!", "sub": "You are a counting superstar! Bye-bye!"}
+    ]
+  },
+  "ep04_clover_learns_to_wait": {
+    "title": "Clover the Bunny Learns Patience! | Cozy Moral Story for Kids (Ages 2-6)",
+    "badge": "TAKE TURNS!",
+    "line1": "LEARN TO",
+    "line2": "WAIT!",
+    "description": "Clover wants to go first on the meadow picnic! Join Sunny, Pip, Clover, and Rusty as they learn how waiting calmly and taking turns makes playtime twice as fun for everyone.\n\n#PatienceForKids #TakingTurns #MoralStory #SunnyCubTales #KidsStories",
+    "tags": ["patience story for kids", "taking turns", "bunny story", "moral story for kids", "toddler behavior", "SunnyCub Tales", "made for kids"],
+    "scenes": [
+      {"type": "intro", "voice": "narrator", "spoken": "Welcome to SunnyCub Tales! Today's story is: Clover the Bunny Learns Patience!", "sub": "Clover the Bunny Learns Patience!"},
+      {"type": "meadow_walk", "voice": "narrator", "spoken": "One warm afternoon, Clover found a shiny basket of strawberries and wanted to jump right in first!", "sub": "Clover wanted to go first right away!"},
+      {"type": "shy_talk", "voice": "narrator", "spoken": "Rusty was still picking berries. Sunny smiled gently and said: Waiting takes just a tiny breath, Clover.", "sub": "Waiting takes just a tiny deep breath!"},
+      {"type": "heart_idea", "voice": "sunny", "spoken": "Let's take one slow breath in... and blow a butterfly wish out!", "sub": "Sunny: \"Take a slow breath... and take turns!\""},
+      {"type": "picnic", "voice": "narrator", "spoken": "Clover waited calmly, and when everyone took turns, the whole meadow burst into giggles and smiles!", "sub": "Taking turns makes playtime twice as fun!"},
+      {"type": "outro", "voice": "narrator", "spoken": "Patience helps our hearts grow strong! See you tomorrow for another SunnyCub tale. Bye-bye!", "sub": "Patience helps our hearts grow strong! Bye-bye!"}
+    ]
+  },
+  "ep05_rusty_cleans_up_toys": {
+    "title": "Rusty the Fox Cleans Up His Toys! | Helpful Habits Story for Kids (Ages 2-6)",
+    "badge": "CLEAN UP TIME!",
+    "line1": "CLEAN UP",
+    "line2": "TIME!",
+    "description": "Uh oh! After a big day of play, the cozy cottage floor is messy. Join Rusty, Sunny, Pip, and Clover as they turn tidy-up time into a happy teamwork game!\n\n#CleanUpSong #TidyUp #GoodHabitsForKids #SunnyCubTales #PreschoolStories",
+    "tags": ["clean up story for kids", "tidy up", "good habits", "teamwork story", "fox story", "SunnyCub Tales", "made for kids"],
+    "scenes": [
+      {"type": "intro", "voice": "narrator", "spoken": "Welcome to SunnyCub Tales! Today's story is: Rusty the Fox Cleans Up His Toys!", "sub": "Rusty the Fox Cleans Up His Toys!"},
+      {"type": "bedroom", "voice": "narrator", "spoken": "After playing inside the cozy wooden cottage, Sunny noticed Rusty looked tired and overwhelmed.", "sub": "Cleaning up looked hard all alone..."},
+      {"type": "heart_idea", "voice": "sunny", "spoken": "When friends tidy up together, it's fast and fun! Let's help Rusty!", "sub": "Sunny: \"Let's clean up together!\""},
+      {"type": "picnic", "voice": "narrator", "spoken": "Pick up, put away, neat and bright! In just a minute, everything sparkled cleanly, and all four friends cheered!", "sub": "Teamwork makes clean-up fast and fun!"},
+      {"type": "outro", "voice": "narrator", "spoken": "Great job being a big helper! Subscribe for a new SunnyCub tale tomorrow. Bye-bye!", "sub": "Great job being a big helper! Bye-bye!"}
+    ]
+  },
+  "ep06_colors_of_the_meadow": {
+    "title": "Learn Rainbow Colors with Sunny Bear! | Preschool Learning Story (Ages 2-5)",
+    "badge": "LEARN COLORS!",
+    "line1": "RAINBOW",
+    "line2": "COLORS!",
+    "description": "Point and say every bright rainbow color with Sunny, Pip, Clover, and Rusty! Red, Orange, Yellow, Green, Blue, and Purple come alive in the sunny meadow.\n\n#LearnColors #RainbowColors #ToddlerLearning #SunnyCubTales #Preschool",
+    "tags": ["learn colors", "rainbow colors for kids", "colors for toddlers", "preschool learning", "SunnyCub Tales", "made for kids"],
+    "scenes": [
+      {"type": "intro", "voice": "narrator", "spoken": "Welcome to SunnyCub Tales! Let's learn the bright colors of the rainbow!", "sub": "Learn Rainbow Colors with Sunny!"},
+      {"type": "colors_1", "voice": "narrator", "spoken": "Look up at the giant rainbow! Red like juicy strawberries! Orange like Rusty the fox! Yellow like the warm sunny sky!", "sub": "RED  •  ORANGE  •  YELLOW"},
+      {"type": "colors_2", "voice": "narrator", "spoken": "Now look at three more! Green like soft meadow grass! Blue like Pip the bluebird! Purple like sweet lavender flowers!", "sub": "GREEN  •  BLUE  •  PURPLE"},
+      {"type": "picnic", "voice": "sunny", "spoken": "What is your favorite color today? Every color makes our world bright!", "sub": "Every color makes our world bright!"},
+      {"type": "outro", "voice": "narrator", "spoken": "Awesome job learning rainbow colors! See you tomorrow on SunnyCub Tales. Bye-bye!", "sub": "Awesome job learning colors! Bye-bye!"}
+    ]
+  },
+  "ep07_sunny_brushes_his_teeth": {
+    "title": "Brush, Brush, Sparkle! Sunny's Bedtime Routine | Story for Kids (Ages 2-6)",
+    "badge": "BRUSH & SMILE!",
+    "line1": "BRUSH &",
+    "line2": "SPARKLE!",
+    "description": "It's bedtime in the cozy treehouse cottage! Brush brush sparkle with Sunny the bear cub and Pip as they learn why healthy bedtime habits keep smiles bright and shiny.\n\n#BrushTeeth #BedtimeRoutine #HealthyHabits #SunnyCubTales #KidsStories",
+    "tags": ["brush teeth story", "bedtime routine for kids", "healthy habits", "kids bedtime story", "SunnyCub Tales", "made for kids"],
+    "scenes": [
+      {"type": "intro", "voice": "narrator", "spoken": "Welcome to SunnyCub Tales! Today's bedtime story is: Brush, Brush, Sparkle!", "sub": "Brush, Brush, Sparkle!"},
+      {"type": "bedroom", "voice": "narrator", "spoken": "After a yummy strawberry picnic, the moon rose softly outside Sunny's cozy round window.", "sub": "After yummy berries, it's bedtime!"},
+      {"type": "sunny_cheer", "voice": "sunny", "spoken": "Up and down, left and right, brush my teeth all shiny bright!", "sub": "Sunny: \"Brush, brush, shiny bright!\""},
+      {"type": "night_stars", "voice": "narrator", "spoken": "Now Sunny's smile sparkled just like the tiny stars twinkling in the peaceful night sky!", "sub": "Sparkling clean teeth and sweet dreams!"},
+      {"type": "outro", "voice": "narrator", "spoken": "Sweet dreams, little friend! Subscribe for a new SunnyCub tale tomorrow. Goodnight!", "sub": "Sweet dreams, little friend! Goodnight!"}
+    ]
+  },
+  "ep08_pip_finds_his_brave_wings": {
+    "title": "Pip the Bluebird Is Brave! | Confidence & Courage Story for Kids (Ages 2-6)",
+    "badge": "BE BRAVE!",
+    "line1": "BE",
+    "line2": "BRAVE!",
+    "description": "Pip wants to soar right over the tall meadow tree, yet feels a little nervous! With Sunny, Clover, and Rusty cheering him on, Pip discovers that brave hearts start with one tiny flap.\n\n#BeBrave #ConfidenceForKids #MoralStory #SunnyCubTales #KidsStories",
+    "tags": ["being brave story", "confidence for kids", "courage story", "bird story", "SunnyCub Tales", "made for kids"],
+    "scenes": [
+      {"type": "intro", "voice": "narrator", "spoken": "Welcome to SunnyCub Tales! Today's story is: Pip the Bluebird Is Brave!", "sub": "Pip the Bluebird Is Brave!"},
+      {"type": "shy_talk", "voice": "narrator", "spoken": "Pip felt butterflies in his tummy before trying something brand new in the sky.", "sub": "Sometimes trying something new feels scary..."},
+      {"type": "heart_idea", "voice": "sunny", "spoken": "You can do it, Pip! Just take one tiny brave flap—we are cheering for you!", "sub": "Sunny: \"One tiny brave flap! You can do it!\""},
+      {"type": "picnic", "voice": "narrator", "spoken": "Flap, flap, whoosh! Pip soared right under the bright rainbow while everyone hopped and clapped!", "sub": "Hooray! Pip soared right under the rainbow!"},
+      {"type": "outro", "voice": "narrator", "spoken": "You are brave and wonderful just the way you are! See you tomorrow. Bye-bye!", "sub": "You are brave and wonderful! Bye-bye!"}
+    ]
+  },
+  "ep09_saying_sorry_with_a_hug": {
+    "title": "Sunny Says I'm Sorry! | Friendship & Feelings Story for Kids (Ages 2-6)",
+    "badge": "SAY SORRY!",
+    "line1": "SAY",
+    "line2": "I'M SORRY!",
+    "description": "Oh no! Sunny accidentally bumped Clover's berry basket. Learn how saying 'I'm sorry' from the heart and helping fix a mistake keeps friendships warm and strong.\n\n#SaySorry #FriendshipStory #EmpathyForKids #SunnyCubTales #KidsStories",
+    "tags": ["saying sorry story", "apologizing for kids", "friendship moral", "feelings story", "SunnyCub Tales", "made for kids"],
+    "scenes": [
+      {"type": "intro", "voice": "narrator", "spoken": "Welcome to SunnyCub Tales! Today's story is: Sunny Says I'm Sorry!", "sub": "Sunny Says I'm Sorry!"},
+      {"type": "shy_talk", "voice": "narrator", "spoken": "Oops! By accident, Sunny knocked over Clover's little basket. Everyone makes mistakes sometimes.", "sub": "Oops! Everyone makes mistakes sometimes."},
+      {"type": "heart_idea", "voice": "sunny", "spoken": "I'm really sorry, Clover! Let me help you pick up every single berry!", "sub": "Sunny: \"I'm sorry, Clover! Let me help!\""},
+      {"type": "picnic", "voice": "narrator", "spoken": "Clover gave Sunny a gentle smile. Saying sorry and helping made their friendship even stronger!", "sub": "Kindness and sorry heal little mistakes!"},
+      {"type": "outro", "voice": "narrator", "spoken": "A caring heart is the best gift of all. Subscribe for tomorrow's SunnyCub tale. Bye-bye!", "sub": "A caring heart is the best gift! Bye-bye!"}
+    ]
+  },
+  "ep10_trying_new_yummy_veggies": {
+    "title": "One Tiny Bite! Trying New Healthy Foods | Kids Story (Ages 2-6)",
+    "badge": "YUMMY VEGGIES!",
+    "line1": "ONE TINY",
+    "line2": "BITE!",
+    "description": "Sunny only wanted sweet berries—until Clover and Rusty invited him to try crunchy, colorful garden veggies! One tiny bite leads to a big happy surprise.\n\n#HealthyEating #TryingNewFoods #KidsStory #SunnyCubTales #ToddlerStories",
+    "tags": ["healthy eating for kids", "try new foods", "veggies story", "toddler picky eater", "SunnyCub Tales", "made for kids"],
+    "scenes": [
+      {"type": "intro", "voice": "narrator", "spoken": "Welcome to SunnyCub Tales! Today's story is: One Tiny Bite!", "sub": "One Tiny Bite! Trying New Healthy Foods"},
+      {"type": "meadow_walk", "voice": "narrator", "spoken": "Sunny loved sweet red strawberries, yet wrinkled his nose at crunchy green garden veggies.", "sub": "Sunny wasn't sure about trying new veggies..."},
+      {"type": "sunny_cheer", "voice": "sunny", "spoken": "Hmm... maybe I can try just ONE tiny bite to see!", "sub": "Sunny: \"Let's try just ONE tiny bite!\""},
+      {"type": "picnic", "voice": "narrator", "spoken": "Crunch, crunch, yum! Sunny loved the fresh taste—healthy food gives our bodies energy to run and play!", "sub": "Healthy foods help us grow big and strong!"},
+      {"type": "outro", "voice": "narrator", "spoken": "Great job trying something new! See you tomorrow on SunnyCub Tales. Bye-bye!", "sub": "Great job trying something new! Bye-bye!"}
+    ]
+  },
+  "ep11_listening_ears_in_the_forest": {
+    "title": "Clover's Big Listening Ears! | Calm Story for Toddlers (Ages 2-5)",
+    "badge": "LISTEN CLOSE!",
+    "line1": "LISTENING",
+    "line2": "EARS!",
+    "description": "Quiet down with Clover the bunny and hear the gentle sounds of the sunny meadow! A calm, soothing story that helps toddlers practice mindful listening.\n\n#ListeningEars #CalmStory #ToddlerStory #SunnyCubTales #Preschool",
+    "tags": ["listening skills for kids", "calm bedtime story", "quiet story", "bunny ears", "SunnyCub Tales", "made for kids"],
+    "scenes": [
+      {"type": "intro", "voice": "narrator", "spoken": "Welcome to SunnyCub Tales! Put on your big listening ears with Clover!", "sub": "Clover's Big Listening Ears!"},
+      {"type": "meadow_walk", "voice": "narrator", "spoken": "When everyone gets quiet and listens closely, the meadow sings wonderful songs!", "sub": "Quiet ears hear wonderful meadow songs!"},
+      {"type": "heart_idea", "voice": "sunny", "spoken": "Tweet tweet goes Pip! Rustle rustle go the leaves! Shhh... can you hear them?", "sub": "Listen close: tweet-tweet and gentle wind!"},
+      {"type": "night_stars", "voice": "narrator", "spoken": "Listening kindly shows our friends that we care about what they say.", "sub": "Listening kindly shows our friends we care!"},
+      {"type": "outro", "voice": "narrator", "spoken": "Thank you for listening so nicely today! Subscribe for tomorrow's tale. Bye-bye!", "sub": "Thank you for listening nicely! Bye-bye!"}
+    ]
+  },
+  "ep12_big_and_small_shapes": {
+    "title": "Circle, Square & Triangle Picnic! | Early Learning Story for Kids (Ages 2-5)",
+    "badge": "LEARN SHAPES!",
+    "line1": "FUN",
+    "line2": "SHAPES!",
+    "description": "Spot circles, squares, triangles, and stars at Sunny's sunny meadow picnic! Fun, clear early-learning story for toddlers and preschoolers.\n\n#LearnShapes #ShapesForKids #PreschoolLearning #SunnyCubTales #ToddlerVideo",
+    "tags": ["learn shapes", "circle square triangle", "shapes for toddlers", "preschool learning", "SunnyCub Tales", "made for kids"],
+    "scenes": [
+      {"type": "intro", "voice": "narrator", "spoken": "Welcome to SunnyCub Tales! Let's learn shapes at the sunny picnic!", "sub": "Circle, Square & Triangle Picnic!"},
+      {"type": "shapes_show", "voice": "narrator", "spoken": "Look at the bright shapes floating in the sky! A round red Circle! A sunny blue Square! A happy yellow Triangle!", "sub": "CIRCLE  •  SQUARE  •  TRIANGLE"},
+      {"type": "picnic", "voice": "sunny", "spoken": "Our sun is a circle, our quilt has squares, and fox ears are triangles! Shapes are everywhere!", "sub": "Shapes are everywhere in our sunny world!"},
+      {"type": "outro", "voice": "narrator", "spoken": "You found all the shapes! See you tomorrow for another SunnyCub tale. Bye-bye!", "sub": "You found all the shapes! Bye-bye!"}
+    ]
+  },
+  "ep13_helping_hands_garden": {
+    "title": "Helping Hands Make a Happy Garden! | Teamwork Story for Kids (Ages 2-6)",
+    "badge": "HELP A FRIEND!",
+    "line1": "HELPING",
+    "line2": "HANDS!",
+    "description": "When Sunny, Pip, Clover, and Rusty work together, tiny seeds turn into a bright garden of flowers! A joyful story about teamwork and helping others.\n\n#TeamworkForKids #HelpingHands #KindnessStory #SunnyCubTales #KidsStories",
+    "tags": ["helping others story", "teamwork for kids", "kindness story", "garden story", "SunnyCub Tales", "made for kids"],
+    "scenes": [
+      {"type": "intro", "voice": "narrator", "spoken": "Welcome to SunnyCub Tales! Today's story is: Helping Hands Make a Happy Garden!", "sub": "Helping Hands Make a Happy Garden!"},
+      {"type": "meadow_walk", "voice": "narrator", "spoken": "Sunny planted tiny flower seeds, yet watering the whole meadow felt big for one little bear.", "sub": "A big garden needs helping hands!"},
+      {"type": "heart_idea", "voice": "sunny", "spoken": "Clover, Rusty, Pip—let's plant and water together!", "sub": "Sunny: \"Let's grow our garden together!\""},
+      {"type": "picnic", "voice": "narrator", "spoken": "With four pairs of helping paws and wings, bright daisies bloomed everywhere across the hill!", "sub": "Helping hands make wonderful things bloom!"},
+      {"type": "outro", "voice": "narrator", "spoken": "Who can you help today? Subscribe for tomorrow's SunnyCub tale. Bye-bye!", "sub": "Who can you help today? Bye-bye!"}
+    ]
+  },
+  "ep14_goodnight_little_stars": {
+    "title": "Goodnight, Little Meadow Stars! | Calming Sleep Story for Kids (Ages 2-6)",
+    "badge": "GOODNIGHT!",
+    "line1": "GOODNIGHT",
+    "line2": "STARS!",
+    "description": "Drift off peacefully under a calm starry sky with Sunny the bear cub, Pip, Clover, and Rusty. A gentle, soothing bedtime sleep story for toddlers and preschoolers.\n\n#SleepStory #BedtimeStoryForKids #GoodnightStory #SunnyCubTales #CalmBedtime",
+    "tags": ["sleep story for kids", "calming bedtime story", "goodnight story", "stars bedtime", "SunnyCub Tales", "made for kids"],
+    "scenes": [
+      {"type": "intro", "voice": "narrator", "spoken": "Welcome to SunnyCub Tales. Let's say goodnight to the little meadow stars.", "sub": "Goodnight, Little Meadow Stars!"},
+      {"type": "night_stars", "voice": "narrator", "spoken": "Softly, gently, the sky turns deep cozy blue. One by one, golden stars twinkle awake above the hills.", "sub": "Goodnight stars... goodnight moon..."},
+      {"type": "bedroom", "voice": "sunny", "spoken": "Goodnight, Pip. Goodnight, bright stars. Thank you for a happy sunny day.", "sub": "Sunny: \"Thank you for a happy sunny day...\""},
+      {"type": "night_stars", "voice": "narrator", "spoken": "Close your sleepy eyes, take one slow calm breath, and drift into the sweetest dreams.", "sub": "Close your eyes and dream sweet dreams..."},
+      {"type": "outro", "voice": "narrator", "spoken": "Goodnight, little friend. Sweet dreams until tomorrow's SunnyCub tale.", "sub": "Goodnight, sweet dreams!"}
+    ]
+  }
+}

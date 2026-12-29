@@ -1,0 +1,66 @@
+name: Daily SunnyCub Tales Upload
+
+on:
+  schedule:
+    # 02:30 UTC = 08:00 AM IST every day (covers 9:00 AM IST weekends & 4:30 PM IST weekdays!)
+    - cron: "30 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  produce-and-upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install rounded fonts & ffmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core fonts-liberation fonts-lato || true
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Restore YouTube OAuth credentials from secrets
+        env:
+          YOUTUBE_CLIENT_SECRETS: ${{ secrets.YOUTUBE_CLIENT_SECRETS }}
+          YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
+        run: |
+          mkdir -p credentials
+          printf '%s' "$YOUTUBE_CLIENT_SECRETS" > credentials/client_secrets.json
+          printf '%s' "$YOUTUBE_TOKEN" > credentials/token.json
+
+      - name: Render next SunnyCub Tales episode
+        id: render
+        run: |
+          python studio/render_daily.py | tee render.log
+          META=$(grep '^METADATA_PATH=' render.log | tail -n1 | cut -d= -f2-)
+          echo "meta_path=$META" >> "$GITHUB_OUTPUT"
+
+      - name: Upload & schedule episode on YouTube
+        if: steps.render.outputs.meta_path != ''
+        run: python studio/youtube_upload.py --metadata "${{ steps.render.outputs.meta_path }}"
+
+      - name: Commit updated episodes catalog
+        if: steps.render.outputs.meta_path != ''
+        run: |
+          git config user.name "SunnyCub Bot"
+          git config user.email "surajwalve39@gmail.com"
+          git add studio/episodes_catalog.json
+          git diff --cached --quiet || git commit -m "chore: mark episode uploaded via daily workflow"
+          git push
+
+      - name: Clean up credentials
+        if: always()
+        run: rm -rf credentials/

@@ -1,0 +1,127 @@
+{
+  "channel": {
+    "name": "SunnyCub Tales",
+    "handle": "@SunnyCubTalesKids",
+    "channelId": "UCFL8IBsXZ0xYHUfEOpZCMnQ",
+    "studioUrl": "https://studio.youtube.com/channel/UCFL8IBsXZ0xYHUfEOpZCMnQ",
+    "weekdayPublishIST": "16:30",
+    "weekendPublishIST": "09:00"
+  },
+  "episodes": [
+    {
+      "ep": 1,
+      "slug": "ep01_sunny_learns_to_share",
+      "status": "uploaded",
+      "title": "Sunny the Little Bear Learns to Share! | Bedtime Moral Story for Kids (Ages 2-6)",
+      "theme": "Sharing & Kindness",
+      "badge": "LEARN TO SHARE!",
+      "videoId": "ySHkJ6bpwNQ",
+      "videoUrl": "https://www.youtube.com/watch?v=ySHkJ6bpwNQ",
+      "scheduledPublishIST": "2026-12-29 04:30 PM IST"
+    },
+    {
+      "ep": 2,
+      "slug": "ep02_magic_words_please_thank_you",
+      "status": "planned",
+      "title": "The Magic Words: Please & Thank You! | SunnyCub Tales Story for Kids (Ages 2-6)",
+      "theme": "Good Manners",
+      "badge": "MAGIC WORDS!"
+    },
+    {
+      "ep": 3,
+      "slug": "ep03_count_the_rainbow_berries",
+      "status": "planned",
+      "title": "Count 1 to 10 with Sunny & Pip! | Fun Learning Story for Toddlers (Ages 2-5)",
+      "theme": "Counting 1-10",
+      "badge": "COUNT 1 TO 10!"
+    },
+    {
+      "ep": 4,
+      "slug": "ep04_clover_learns_to_wait",
+      "status": "planned",
+      "title": "Clover the Bunny Learns Patience! | Cozy Moral Story for Kids (Ages 2-6)",
+      "theme": "Patience & Taking Turns",
+      "badge": "TAKE TURNS!"
+    },
+    {
+      "ep": 5,
+      "slug": "ep05_rusty_cleans_up_toys",
+      "status": "planned",
+      "title": "Rusty the Fox Cleans Up His Toys! | Helpful Habits Story for Kids (Ages 2-6)",
+      "theme": "Tidying Up",
+      "badge": "CLEAN UP TIME!"
+    },
+    {
+      "ep": 6,
+      "slug": "ep06_colors_of_the_meadow",
+      "status": "planned",
+      "title": "Learn Rainbow Colors with Sunny Bear! | Preschool Learning Story (Ages 2-5)",
+      "theme": "Colors",
+      "badge": "LEARN COLORS!"
+    },
+    {
+      "ep": 7,
+      "slug": "ep07_sunny_brushes_his_teeth",
+      "status": "planned",
+      "title": "Brush, Brush, Sparkle! Sunny's Bedtime Routine | Story for Kids (Ages 2-6)",
+      "theme": "Bedtime Hygiene",
+      "badge": "BRUSH & SMILE!"
+    },
+    {
+      "ep": 8,
+      "slug": "ep08_pip_finds_his_brave_wings",
+      "status": "planned",
+      "title": "Pip the Bluebird Is Brave! | Confidence & Courage Story for Kids (Ages 2-6)",
+      "theme": "Being Brave",
+      "badge": "BE BRAVE!"
+    },
+    {
+      "ep": 9,
+      "slug": "ep09_saying_sorry_with_a_hug",
+      "status": "planned",
+      "title": "Sunny Says I'm Sorry! | Friendship & Feelings Story for Kids (Ages 2-6)",
+      "theme": "Empathy & Apologizing",
+      "badge": "SAY SORRY!"
+    },
+    {
+      "ep": 10,
+      "slug": "ep10_trying_new_yummy_veggies",
+      "status": "planned",
+      "title": "One Tiny Bite! Trying New Healthy Foods | Kids Story (Ages 2-6)",
+      "theme": "Healthy Eating",
+      "badge": "YUMMY VEGGIES!"
+    },
+    {
+      "ep": 11,
+      "slug": "ep11_listening_ears_in_the_forest",
+      "status": "planned",
+      "title": "Clover's Big Listening Ears! | Calm Story for Toddlers (Ages 2-5)",
+      "theme": "Listening",
+      "badge": "LISTEN CLOSE!"
+    },
+    {
+      "ep": 12,
+      "slug": "ep12_big_and_small_shapes",
+      "status": "planned",
+      "title": "Circle, Square & Triangle Picnic! | Early Learning Story for Kids (Ages 2-5)",
+      "theme": "Shapes",
+      "badge": "LEARN SHAPES!"
+    },
+    {
+      "ep": 13,
+      "slug": "ep13_helping_hands_garden",
+      "status": "planned",
+      "title": "Helping Hands Make a Happy Garden! | Teamwork Story for Kids (Ages 2-6)",
+      "theme": "Helping Others",
+      "badge": "HELP A FRIEND!"
+    },
+    {
+      "ep": 14,
+      "slug": "ep14_goodnight_little_stars",
+      "status": "planned",
+      "title": "Goodnight, Little Meadow Stars! | Calming Sleep Story for Kids (Ages 2-6)",
+      "theme": "Bedtime Calm",
+      "badge": "GOODNIGHT!"
+    }
+  ]
+}
