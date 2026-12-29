@@ -22,7 +22,7 @@ import artwork as aw
 import audio_synth as synth
 
 W, H = 1920, 1080
-FPS = 30
+FPS = 24
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
 
 VOICES = {
@@ -319,6 +319,57 @@ async def gen_tts(ep_dir: str, scenes: list):
     return clips
 
 
+def enrich_story_scenes(story: dict) -> list:
+    """Add interactive warm-up, lesson review & mini-counting moments to boost watch-time & retention (~2-3 min)."""
+    scenes = list(story["scenes"])
+    is_hi = story.get("language", "en") == "hi"
+    badge_clean = story.get("badge", "kindness").replace("!", "").strip().title()
+
+    if is_hi:
+        warmup = {
+            "type": "sunny_cheer",
+            "voice": "hi_sunny",
+            "spoken": "नमस्ते नन्हें दोस्त! चलो हाथ हिलाकर सनी, पिप, क्लोवर और रस्टी को हैलो बोलें! एक, दो, तीन — हैलो!",
+            "sub": "Haath hila kar sabko HELLO bolo! 1, 2, 3!",
+        }
+        review = {
+            "type": "heart_idea",
+            "voice": "hi_narrator",
+            "spoken": "रुक कर थोड़ा सोचो! आज हमने क्या प्यारी बात सीखी? शाबाश! हमेशा प्यार, सब्र और मदद से रहना सबको खुश करता है!",
+            "sub": "Aaj humne seekha: Pyaar aur Madad sabse zaroori hai!",
+        }
+        count_bonus = {
+            "type": "count_1_5",
+            "voice": "hi_narrator",
+            "spoken": "चलो जाने से पहले पाँच खुशी के बुलबुले गिनें! एक! दो! तीन! चार! पाँच! वाह, तुमने बहुत बढ़िया किया!",
+            "sub": "Bonus Ginti: 1 • 2 • 3 • 4 • 5 !",
+        }
+    else:
+        warmup = {
+            "type": "sunny_cheer",
+            "voice": "sunny",
+            "spoken": "Hi, little friend! Can you wave your hand and say hello to Sunny, Pip, Clover, and Rusty? One, two, three — hello!",
+            "sub": "Wave hello to Sunny & friends! 1, 2, 3!",
+        }
+        review = {
+            "type": "heart_idea",
+            "voice": "narrator",
+            "spoken": f"Pause and smile, little friend! What did we learn today? That's right — {badge_clean}! When we practice kindness every day, everyone feels sunny and happy!",
+            "sub": f"Today's Lesson: {badge_clean}!",
+        }
+        count_bonus = {
+            "type": "count_1_5",
+            "voice": "narrator",
+            "spoken": "Before we wave goodbye, let's count five happy meadow sparkles together! One! Two! Three! Four! Five! Yay, great job!",
+            "sub": "Bonus Counting: 1 • 2 • 3 • 4 • 5 !",
+        }
+
+    # Insert warm-up after intro, and review + bonus counting right before outro
+    if len(scenes) >= 2:
+        scenes = [scenes[0], warmup] + scenes[1:-1] + [review, count_bonus, scenes[-1]]
+    return scenes
+
+
 def render_episode(slug: str, ep_num: int, story: dict):
     ep_dir = os.path.join(EPISODES_ROOT, slug)
     os.makedirs(ep_dir, exist_ok=True)
@@ -328,7 +379,8 @@ def render_episode(slug: str, ep_num: int, story: dict):
 
     print(f"Rendering Episode {ep_num}: {story['title']}")
     make_thumbnail(story, thumb_png)
-    clips = asyncio.run(gen_tts(ep_dir, story["scenes"]))
+    full_scenes = enrich_story_scenes(story)
+    clips = asyncio.run(gen_tts(ep_dir, full_scenes))
 
     total_dur = sum(dur + pad for _, _, dur, _, pad in clips) + 0.5
     n = int(synth.SR * total_dur)

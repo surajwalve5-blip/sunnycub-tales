@@ -2,10 +2,12 @@ name: Daily SunnyCub Tales Upload
 
 on:
   schedule:
-    # 02:30 UTC = 08:00 AM IST every day
-    # Uploads 1 English episode (4:30 PM IST weekdays / 9:00 AM IST weekends)
-    # AND 1 Hindi episode (6:30 PM IST daily)!
-    - cron: "30 2 * * *"
+    # 01:30 UTC = 07:00 AM IST every day (before all peak kids slots!):
+    #  - 08:00 AM IST: Daily vertical YouTube Short (9:16 quiz/counting for fast subscribers!)
+    #  - 10:00 AM IST (Sundays): 4-Story Compilation (fast 4,000 watch hours!)
+    #  - 04:30 PM IST (09:00 AM Sat-Sun): Daily English Story (~2-3 min)
+    #  - 06:30 PM IST (daily): Daily Hindi Story (~2-3 min)
+    - cron: "30 1 * * *"
   workflow_dispatch:
 
 permissions:
@@ -14,7 +16,7 @@ permissions:
 jobs:
   produce-and-upload:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 45
 
     steps:
       - name: Checkout repository
@@ -43,7 +45,17 @@ jobs:
           printf '%s' "$YOUTUBE_CLIENT_SECRETS" > credentials/client_secrets.json
           printf '%s' "$YOUTUBE_TOKEN" > credentials/token.json
 
-      - name: Render & upload daily English episode
+      - name: Render & upload daily YouTube Short (8:00 AM IST)
+        run: |
+          python studio/render_short.py | tee render_short.log
+          META=$(grep '^METADATA_PATH=' render_short.log | tail -n1 | cut -d= -f2-)
+          if [ -n "$META" ]; then
+            python studio/youtube_upload.py --metadata "$META"
+          else
+            echo "No planned Shorts left."
+          fi
+
+      - name: Render & upload daily English episode (4:30 PM IST / 9:00 AM weekends)
         run: |
           python studio/render_daily.py --lang en | tee render_en.log
           META=$(grep '^METADATA_PATH=' render_en.log | tail -n1 | cut -d= -f2-)
@@ -53,7 +65,7 @@ jobs:
             echo "No planned English episodes left."
           fi
 
-      - name: Render & upload daily Hindi episode
+      - name: Render & upload daily Hindi episode (6:30 PM IST)
         run: |
           python studio/render_daily.py --lang hi | tee render_hi.log
           META=$(grep '^METADATA_PATH=' render_hi.log | tail -n1 | cut -d= -f2-)
@@ -63,12 +75,22 @@ jobs:
             echo "No planned Hindi episodes left."
           fi
 
-      - name: Commit updated episodes catalog
+      - name: Render & upload Weekly Sunday Compilation (10:00 AM IST Sundays)
+        run: |
+          python studio/render_compilation.py | tee render_comp.log
+          META=$(grep '^METADATA_PATH=' render_comp.log | tail -n1 | cut -d= -f2-)
+          if [ -n "$META" ]; then
+            python studio/youtube_upload.py --metadata "$META"
+          else
+            echo "Not Sunday — skipped compilation."
+          fi
+
+      - name: Commit updated catalogs
         run: |
           git config user.name "SunnyCub Bot"
           git config user.email "surajwalve39@gmail.com"
-          git add studio/episodes_catalog.json
-          git diff --cached --quiet || git commit -m "chore: mark daily EN + HI episodes uploaded"
+          git add studio/episodes_catalog.json studio/shorts_catalog.json
+          git diff --cached --quiet || git commit -m "chore: mark daily Short + EN + HI episodes uploaded"
           git push
 
       - name: Clean up credentials
