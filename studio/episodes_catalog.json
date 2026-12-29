@@ -122,6 +122,96 @@
       "title": "Goodnight, Little Meadow Stars! | Calming Sleep Story for Kids (Ages 2-6)",
       "theme": "Bedtime Calm",
       "badge": "GOODNIGHT!"
+    },
+    {
+      "ep": 101,
+      "slug": "hi_01_sunny_mil_baant_kar_khana",
+      "language": "hi",
+      "status": "planned",
+      "title": "सनी भालू ने सीखा मिल-बाँट कर खाना! | Sunny Bhalu Hindi Moral Story for Kids (Ages 2-6)",
+      "theme": "Sharing (Hindi)",
+      "badge": "HINDI KAHANI"
+    },
+    {
+      "ep": 102,
+      "slug": "hi_02_jaadui_shabd_kripaya_dhanyawad",
+      "language": "hi",
+      "status": "planned",
+      "title": "जादुई शब्द: कृपया और धन्यवाद! | Good Manners Hindi Story for Kids (Ages 2-6)",
+      "theme": "Good Manners (Hindi)",
+      "badge": "HINDI KAHANI"
+    },
+    {
+      "ep": 103,
+      "slug": "hi_03_ginti_1_se_10",
+      "language": "hi",
+      "status": "planned",
+      "title": "1 से 10 तक गिनती सीखें सनी भालू के साथ! | Hindi Counting Story for Toddlers (Ages 2-5)",
+      "theme": "Counting 1-10 (Hindi)",
+      "badge": "GINTI SIKHO!"
+    },
+    {
+      "ep": 104,
+      "slug": "hi_04_indradhanush_ke_rang",
+      "language": "hi",
+      "status": "planned",
+      "title": "इंद्रधनुष के रंग सीखें! | Learn Colors in Hindi for Kids (Ages 2-5)",
+      "theme": "Colors (Hindi)",
+      "badge": "RANG SIKHO!"
+    },
+    {
+      "ep": 105,
+      "slug": "hi_05_clover_ka_dhairya",
+      "language": "hi",
+      "status": "planned",
+      "title": "क्लोवर खरगोश ने सीखा सब्र करना! | Patience Hindi Moral Story for Kids",
+      "theme": "Patience (Hindi)",
+      "badge": "HINDI KAHANI"
+    },
+    {
+      "ep": 106,
+      "slug": "hi_06_daant_chamkao_sunny",
+      "language": "hi",
+      "status": "planned",
+      "title": "ब्रश करो, दांत चमकाओ! | Bedtime Hygiene Hindi Story for Kids (Ages 2-6)",
+      "theme": "Bedtime Routine (Hindi)",
+      "badge": "GOOD HABITS"
+    },
+    {
+      "ep": 107,
+      "slug": "hi_07_shubh_ratri_taare",
+      "language": "hi",
+      "status": "planned",
+      "title": "शुभ रात्रि, नन्हें तारे! | Calm Bedtime Sleep Story in Hindi for Kids",
+      "theme": "Sleep Story (Hindi)",
+      "badge": "SLEEP STORY"
+    },
+    {
+      "ep": 108,
+      "slug": "hi_08_pip_ki_bahaduri",
+      "language": "hi",
+      "status": "planned",
+      "title": "पिप चिड़िया की बहादुरी! | Being Brave Hindi Moral Story for Kids",
+      "theme": "Being Brave (Hindi)",
+      "badge": "HINDI KAHANI"
+    },
+    {
+      "ep": 109,
+      "slug": "hi_09_maaf_karna_dost",
+      "language": "hi",
+      "status": "planned",
+      "title": "सनी ने कहा: मुझे माफ़ कर दो! | Sorry Hindi Moral Story for Kids",
+      "theme": "Saying Sorry (Hindi)",
+      "badge": "HINDI KAHANI"
+    },
+    {
+      "ep": 110,
+      "slug": "hi_10_aakar_sikho",
+      "language": "hi",
+      "status": "planned",
+      "title": "आकार सीखें: गोला, चौकोर और त्रिकोण! | Learn Shapes in Hindi for Kids",
+      "theme": "Shapes (Hindi)",
+      "badge": "AAKAR SIKHO!"
     }
   ]
 }

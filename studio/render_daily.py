@@ -28,6 +28,8 @@ FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
 VOICES = {
     "narrator": ("en-US-AvaNeural", "-4%"),
     "sunny": ("en-US-AnaNeural", "+2%"),
+    "hi_narrator": ("hi-IN-SwaraNeural", "-5%"),
+    "hi_sunny": ("hi-IN-MadhurNeural", "+2%"),
 }
 
 
@@ -405,12 +407,15 @@ def render_episode(slug: str, ep_num: int, story: dict):
         "description": story["description"],
         "tags": story["tags"],
         "categoryId": "27",
+        "language": story.get("language", "en"),
+        "publishHourIST": story.get("publishHourIST"),
+        "publishMinuteIST": story.get("publishMinuteIST"),
         "videoPath": out_mp4,
         "thumbnailPath": thumb_png,
         "madeForKids": True,
     }
     with open(meta_json, "w", encoding="utf-8") as f:
-        json.dump(meta, f, indent=2)
+        json.dump(meta, f, indent=2, ensure_ascii=False)
 
     print(f"DONE: {out_mp4} ({os.path.getsize(out_mp4)/1048576:.2f} MB)")
     print(f"METADATA_PATH={meta_json}")
@@ -418,14 +423,27 @@ def render_episode(slug: str, ep_num: int, story: dict):
 
 
 def main():
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--lang", choices=["en", "hi"], default=None, help="Filter next planned episode by language")
+    args = parser.parse_args()
+
     with open(CATALOG_PATH, "r", encoding="utf-8") as f:
         catalog = json.load(f)
     with open(STORIES_PATH, "r", encoding="utf-8") as f:
         stories = json.load(f)
 
-    next_ep = next((e for e in catalog["episodes"] if e.get("status") == "planned" and e["slug"] in stories), None)
+    next_ep = next(
+        (
+            e for e in catalog["episodes"]
+            if e.get("status") == "planned"
+            and e["slug"] in stories
+            and (args.lang is None or e.get("language", "en") == args.lang)
+        ),
+        None,
+    )
     if not next_ep:
-        print("NO_PLANNED_EPISODES_LEFT")
+        print(f"NO_PLANNED_EPISODES_LEFT (lang={args.lang})")
         sys.exit(0)
 
     slug = next_ep["slug"]

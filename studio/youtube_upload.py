@@ -80,9 +80,15 @@ def verify_target_channel(youtube):
     return ch
 
 
-def next_publish_iso_utc(now_ist: dt.datetime = None) -> str:
-    """Weekdays: 4:30 PM IST (16:30). Weekends: 9:00 AM IST (09:00). Always >= 15 min in future."""
+def next_publish_iso_utc(now_ist: dt.datetime = None, override_hour=None, override_min=None) -> str:
+    """Weekdays: 4:30 PM IST (16:30). Weekends: 9:00 AM IST (09:00). Hindi override: 6:30 PM IST (18:30)."""
     now = now_ist or dt.datetime.now(IST)
+    if override_hour is not None and override_min is not None:
+        target_hour, target_min = int(override_hour), int(override_min)
+        candidate = now.replace(hour=target_hour, minute=target_min, second=0, microsecond=0)
+        if candidate <= now + dt.timedelta(minutes=15):
+            candidate = candidate + dt.timedelta(days=1)
+        return candidate.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), candidate.strftime("%Y-%m-%d %I:%M %p IST")
     target_hour, target_min = (9, 0) if now.weekday() >= 5 else (16, 30)
     candidate = now.replace(hour=target_hour, minute=target_min, second=0, microsecond=0)
     if candidate <= now + dt.timedelta(minutes=15):
@@ -142,18 +148,22 @@ def upload_video(youtube, ep_data: dict, publish_now: bool = False):
         status_body["privacyStatus"] = "public"
         publish_label = "Public (immediate)"
     else:
-        publish_utc, publish_label = next_publish_iso_utc()
+        publish_utc, publish_label = next_publish_iso_utc(
+            override_hour=ep_data.get("publishHourIST"),
+            override_min=ep_data.get("publishMinuteIST"),
+        )
         status_body["privacyStatus"] = "private"
         status_body["publishAt"] = publish_utc
 
+    lang = ep_data.get("language", "en")
     body = {
         "snippet": {
             "title": ep_data["title"][:100],
             "description": ep_data["description"],
             "tags": ep_data.get("tags", []),
             "categoryId": ep_data.get("categoryId", "27"),  # 27 = Education
-            "defaultLanguage": "en",
-            "defaultAudioLanguage": "en",
+            "defaultLanguage": lang,
+            "defaultAudioLanguage": lang,
         },
         "status": status_body,
     }

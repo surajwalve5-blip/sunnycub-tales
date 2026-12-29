@@ -2,7 +2,9 @@ name: Daily SunnyCub Tales Upload
 
 on:
   schedule:
-    # 02:30 UTC = 08:00 AM IST every day (covers 9:00 AM IST weekends & 4:30 PM IST weekdays!)
+    # 02:30 UTC = 08:00 AM IST every day
+    # Uploads 1 English episode (4:30 PM IST weekdays / 9:00 AM IST weekends)
+    # AND 1 Hindi episode (6:30 PM IST daily)!
     - cron: "30 2 * * *"
   workflow_dispatch:
 
@@ -12,7 +14,7 @@ permissions:
 jobs:
   produce-and-upload:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 35
 
     steps:
       - name: Checkout repository
@@ -41,24 +43,32 @@ jobs:
           printf '%s' "$YOUTUBE_CLIENT_SECRETS" > credentials/client_secrets.json
           printf '%s' "$YOUTUBE_TOKEN" > credentials/token.json
 
-      - name: Render next SunnyCub Tales episode
-        id: render
+      - name: Render & upload daily English episode
         run: |
-          python studio/render_daily.py | tee render.log
-          META=$(grep '^METADATA_PATH=' render.log | tail -n1 | cut -d= -f2-)
-          echo "meta_path=$META" >> "$GITHUB_OUTPUT"
+          python studio/render_daily.py --lang en | tee render_en.log
+          META=$(grep '^METADATA_PATH=' render_en.log | tail -n1 | cut -d= -f2-)
+          if [ -n "$META" ]; then
+            python studio/youtube_upload.py --metadata "$META"
+          else
+            echo "No planned English episodes left."
+          fi
 
-      - name: Upload & schedule episode on YouTube
-        if: steps.render.outputs.meta_path != ''
-        run: python studio/youtube_upload.py --metadata "${{ steps.render.outputs.meta_path }}"
+      - name: Render & upload daily Hindi episode
+        run: |
+          python studio/render_daily.py --lang hi | tee render_hi.log
+          META=$(grep '^METADATA_PATH=' render_hi.log | tail -n1 | cut -d= -f2-)
+          if [ -n "$META" ]; then
+            python studio/youtube_upload.py --metadata "$META"
+          else
+            echo "No planned Hindi episodes left."
+          fi
 
       - name: Commit updated episodes catalog
-        if: steps.render.outputs.meta_path != ''
         run: |
           git config user.name "SunnyCub Bot"
           git config user.email "surajwalve39@gmail.com"
           git add studio/episodes_catalog.json
-          git diff --cached --quiet || git commit -m "chore: mark episode uploaded via daily workflow"
+          git diff --cached --quiet || git commit -m "chore: mark daily EN + HI episodes uploaded"
           git push
 
       - name: Clean up credentials
