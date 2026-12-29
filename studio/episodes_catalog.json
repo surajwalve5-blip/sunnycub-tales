@@ -22,10 +22,13 @@
     {
       "ep": 2,
       "slug": "ep02_magic_words_please_thank_you",
-      "status": "planned",
+      "status": "uploaded",
       "title": "The Magic Words: Please & Thank You! | SunnyCub Tales Story for Kids (Ages 2-6)",
       "theme": "Good Manners",
-      "badge": "MAGIC WORDS!"
+      "badge": "MAGIC WORDS!",
+      "videoId": "s8f6zLyCLP0",
+      "videoUrl": "https://www.youtube.com/watch?v=s8f6zLyCLP0",
+      "scheduledPublishIST": "2026-12-30 04:30 PM IST"
     },
     {
       "ep": 3,
@@ -128,7 +131,7 @@
       "slug": "hi_01_sunny_mil_baant_kar_khana",
       "language": "hi",
       "status": "planned",
-      "title": "सनी भालू ने सीखा मिल-बाँट कर खाना! | Sunny Bhalu Hindi Moral Story for Kids (Ages 2-6)",
+      "title": "\u0938\u0928\u0940 \u092d\u093e\u0932\u0942 \u0928\u0947 \u0938\u0940\u0916\u093e \u092e\u093f\u0932-\u092c\u093e\u0901\u091f \u0915\u0930 \u0916\u093e\u0928\u093e! | Sunny Bhalu Hindi Moral Story for Kids (Ages 2-6)",
       "theme": "Sharing (Hindi)",
       "badge": "HINDI KAHANI"
     },
@@ -137,7 +140,7 @@
       "slug": "hi_02_jaadui_shabd_kripaya_dhanyawad",
       "language": "hi",
       "status": "planned",
-      "title": "जादुई शब्द: कृपया और धन्यवाद! | Good Manners Hindi Story for Kids (Ages 2-6)",
+      "title": "\u091c\u093e\u0926\u0941\u0908 \u0936\u092c\u094d\u0926: \u0915\u0943\u092a\u092f\u093e \u0914\u0930 \u0927\u0928\u094d\u092f\u0935\u093e\u0926! | Good Manners Hindi Story for Kids (Ages 2-6)",
       "theme": "Good Manners (Hindi)",
       "badge": "HINDI KAHANI"
     },
@@ -146,7 +149,7 @@
       "slug": "hi_03_ginti_1_se_10",
       "language": "hi",
       "status": "planned",
-      "title": "1 से 10 तक गिनती सीखें सनी भालू के साथ! | Hindi Counting Story for Toddlers (Ages 2-5)",
+      "title": "1 \u0938\u0947 10 \u0924\u0915 \u0917\u093f\u0928\u0924\u0940 \u0938\u0940\u0916\u0947\u0902 \u0938\u0928\u0940 \u092d\u093e\u0932\u0942 \u0915\u0947 \u0938\u093e\u0925! | Hindi Counting Story for Toddlers (Ages 2-5)",
       "theme": "Counting 1-10 (Hindi)",
       "badge": "GINTI SIKHO!"
     },
@@ -155,7 +158,7 @@
       "slug": "hi_04_indradhanush_ke_rang",
       "language": "hi",
       "status": "planned",
-      "title": "इंद्रधनुष के रंग सीखें! | Learn Colors in Hindi for Kids (Ages 2-5)",
+      "title": "\u0907\u0902\u0926\u094d\u0930\u0927\u0928\u0941\u0937 \u0915\u0947 \u0930\u0902\u0917 \u0938\u0940\u0916\u0947\u0902! | Learn Colors in Hindi for Kids (Ages 2-5)",
       "theme": "Colors (Hindi)",
       "badge": "RANG SIKHO!"
     },
@@ -164,7 +167,7 @@
       "slug": "hi_05_clover_ka_dhairya",
       "language": "hi",
       "status": "planned",
-      "title": "क्लोवर खरगोश ने सीखा सब्र करना! | Patience Hindi Moral Story for Kids",
+      "title": "\u0915\u094d\u0932\u094b\u0935\u0930 \u0916\u0930\u0917\u094b\u0936 \u0928\u0947 \u0938\u0940\u0916\u093e \u0938\u092c\u094d\u0930 \u0915\u0930\u0928\u093e! | Patience Hindi Moral Story for Kids",
       "theme": "Patience (Hindi)",
       "badge": "HINDI KAHANI"
     },
@@ -173,7 +176,7 @@
       "slug": "hi_06_daant_chamkao_sunny",
       "language": "hi",
       "status": "planned",
-      "title": "ब्रश करो, दांत चमकाओ! | Bedtime Hygiene Hindi Story for Kids (Ages 2-6)",
+      "title": "\u092c\u094d\u0930\u0936 \u0915\u0930\u094b, \u0926\u093e\u0902\u0924 \u091a\u092e\u0915\u093e\u0913! | Bedtime Hygiene Hindi Story for Kids (Ages 2-6)",
       "theme": "Bedtime Routine (Hindi)",
       "badge": "GOOD HABITS"
     },
@@ -182,7 +185,7 @@
       "slug": "hi_07_shubh_ratri_taare",
       "language": "hi",
       "status": "planned",
-      "title": "शुभ रात्रि, नन्हें तारे! | Calm Bedtime Sleep Story in Hindi for Kids",
+      "title": "\u0936\u0941\u092d \u0930\u093e\u0924\u094d\u0930\u093f, \u0928\u0928\u094d\u0939\u0947\u0902 \u0924\u093e\u0930\u0947! | Calm Bedtime Sleep Story in Hindi for Kids",
       "theme": "Sleep Story (Hindi)",
       "badge": "SLEEP STORY"
     },
@@ -191,7 +194,7 @@
       "slug": "hi_08_pip_ki_bahaduri",
       "language": "hi",
       "status": "planned",
-      "title": "पिप चिड़िया की बहादुरी! | Being Brave Hindi Moral Story for Kids",
+      "title": "\u092a\u093f\u092a \u091a\u093f\u0921\u093c\u093f\u092f\u093e \u0915\u0940 \u092c\u0939\u093e\u0926\u0941\u0930\u0940! | Being Brave Hindi Moral Story for Kids",
       "theme": "Being Brave (Hindi)",
       "badge": "HINDI KAHANI"
     },
@@ -200,7 +203,7 @@
       "slug": "hi_09_maaf_karna_dost",
       "language": "hi",
       "status": "planned",
-      "title": "सनी ने कहा: मुझे माफ़ कर दो! | Sorry Hindi Moral Story for Kids",
+      "title": "\u0938\u0928\u0940 \u0928\u0947 \u0915\u0939\u093e: \u092e\u0941\u091d\u0947 \u092e\u093e\u092b\u093c \u0915\u0930 \u0926\u094b! | Sorry Hindi Moral Story for Kids",
       "theme": "Saying Sorry (Hindi)",
       "badge": "HINDI KAHANI"
     },
@@ -209,7 +212,7 @@
       "slug": "hi_10_aakar_sikho",
       "language": "hi",
       "status": "planned",
-      "title": "आकार सीखें: गोला, चौकोर और त्रिकोण! | Learn Shapes in Hindi for Kids",
+      "title": "\u0906\u0915\u093e\u0930 \u0938\u0940\u0916\u0947\u0902: \u0917\u094b\u0932\u093e, \u091a\u094c\u0915\u094b\u0930 \u0914\u0930 \u0924\u094d\u0930\u093f\u0915\u094b\u0923! | Learn Shapes in Hindi for Kids",
       "theme": "Shapes (Hindi)",
       "badge": "AAKAR SIKHO!"
     }

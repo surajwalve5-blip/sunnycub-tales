@@ -3,7 +3,7 @@
     {
       "id": "sh_01_count_1_5_en",
       "language": "en",
-      "status": "planned",
+      "status": "uploaded",
       "title": "Can You Count 1 to 5 with Sunny Bear? #Shorts #KidsLearning",
       "badge": "COUNT 1 TO 5!",
       "big_text": "1 • 2 • 3 • 4 • 5",
@@ -14,7 +14,14 @@
       "sub_intro": "Count 1 to 5 with Sunny!",
       "sub_mid": "1  •  2  •  3  •  4  •  5 !",
       "sub_outro": "Yay! Subscribe for daily tales!",
-      "tags": ["shorts", "kids shorts", "count 1 to 5", "toddler learning", "SunnyCub Tales", "made for kids"]
+      "tags": [
+        "shorts",
+        "kids shorts",
+        "count 1 to 5",
+        "toddler learning",
+        "SunnyCub Tales",
+        "made for kids"
+      ]
     },
     {
       "id": "sh_02_ginti_1_5_hi",
@@ -30,7 +37,14 @@
       "sub_intro": "1 se 5 tak Ginti Sikho!",
       "sub_mid": "1 Ek • 2 Do • 3 Teen • 4 Chaar • 5 Paanch",
       "sub_outro": "Subscribe for daily Hindi kahani!",
-      "tags": ["shorts", "hindi kids shorts", "1 se 5 ginti", "bacchon ki ginti", "SunnyCub Tales", "made for kids"]
+      "tags": [
+        "shorts",
+        "hindi kids shorts",
+        "1 se 5 ginti",
+        "bacchon ki ginti",
+        "SunnyCub Tales",
+        "made for kids"
+      ]
     },
     {
       "id": "sh_03_guess_color_red",
@@ -46,7 +60,14 @@
       "sub_intro": "What color is a strawberry?",
       "sub_mid": "It's RED! Great job!",
       "sub_outro": "New story every day!",
-      "tags": ["shorts", "learn colors", "kids quiz", "red color", "SunnyCub Tales", "made for kids"]
+      "tags": [
+        "shorts",
+        "learn colors",
+        "kids quiz",
+        "red color",
+        "SunnyCub Tales",
+        "made for kids"
+      ]
     },
     {
       "id": "sh_04_kaunsa_rang_peela",
@@ -62,7 +83,14 @@
       "sub_intro": "Suraj ka rang kaunsa hai?",
       "sub_mid": "PEELA (Yellow)! Shabaash!",
       "sub_outro": "Subscribe to SunnyCub Tales!",
-      "tags": ["shorts", "hindi color quiz", "peela rang", "kids learning hindi", "SunnyCub Tales", "made for kids"]
+      "tags": [
+        "shorts",
+        "hindi color quiz",
+        "peela rang",
+        "kids learning hindi",
+        "SunnyCub Tales",
+        "made for kids"
+      ]
     },
     {
       "id": "sh_05_who_says_tweet",
@@ -78,7 +106,14 @@
       "sub_intro": "Who says tweet-tweet?",
       "sub_mid": "It's PIP the bluebird!",
       "sub_outro": "Subscribe to SunnyCub Tales!",
-      "tags": ["shorts", "animal sounds", "bird sound", "toddler quiz", "SunnyCub Tales", "made for kids"]
+      "tags": [
+        "shorts",
+        "animal sounds",
+        "bird sound",
+        "toddler quiz",
+        "SunnyCub Tales",
+        "made for kids"
+      ]
     },
     {
       "id": "sh_06_magic_word_please",
@@ -94,7 +129,14 @@
       "sub_intro": "What magic word do you say?",
       "sub_mid": "PLEASE & THANK YOU!",
       "sub_outro": "Kind words make everyone smile!",
-      "tags": ["shorts", "magic words", "good manners", "please thank you", "SunnyCub Tales", "made for kids"]
+      "tags": [
+        "shorts",
+        "magic words",
+        "good manners",
+        "please thank you",
+        "SunnyCub Tales",
+        "made for kids"
+      ]
     },
     {
       "id": "sh_07_jaadui_shabd_hi",
@@ -110,7 +152,14 @@
       "sub_intro": "Madad milne par kya bolein?",
       "sub_mid": "DHANYAWAD (Thank You)!",
       "sub_outro": "Subscribe to SunnyCub Tales!",
-      "tags": ["shorts", "good manners hindi", "dhanyawad", "hindi kids", "SunnyCub Tales", "made for kids"]
+      "tags": [
+        "shorts",
+        "good manners hindi",
+        "dhanyawad",
+        "hindi kids",
+        "SunnyCub Tales",
+        "made for kids"
+      ]
     },
     {
       "id": "sh_08_spot_circle",
@@ -126,7 +175,14 @@
       "sub_intro": "What shape is the sun?",
       "sub_mid": "A round CIRCLE! Awesome!",
       "sub_outro": "Subscribe for daily learning!",
-      "tags": ["shorts", "learn shapes", "circle shape", "preschool quiz", "SunnyCub Tales", "made for kids"]
+      "tags": [
+        "shorts",
+        "learn shapes",
+        "circle shape",
+        "preschool quiz",
+        "SunnyCub Tales",
+        "made for kids"
+      ]
     },
     {
       "id": "sh_09_count_stars_hi",
@@ -142,7 +198,14 @@
       "sub_intro": "Chalo taare ginein!",
       "sub_mid": "1  •  2  •  3  Taare!",
       "sub_outro": "Shubh Ratri! Subscribe!",
-      "tags": ["shorts", "hindi bedtime", "taare gino", "kids shorts hindi", "SunnyCub Tales", "made for kids"]
+      "tags": [
+        "shorts",
+        "hindi bedtime",
+        "taare gino",
+        "kids shorts hindi",
+        "SunnyCub Tales",
+        "made for kids"
+      ]
     },
     {
       "id": "sh_10_take_deep_breath",
@@ -158,7 +221,13 @@
       "sub_intro": "Take a slow calm breath!",
       "sub_mid": "Breathe in... and blow out...",
       "sub_outro": "You did amazing! Subscribe!",
-      "tags": ["shorts", "calming exercise for kids", "mindfulness toddlers", "SunnyCub Tales", "made for kids"]
+      "tags": [
+        "shorts",
+        "calming exercise for kids",
+        "mindfulness toddlers",
+        "SunnyCub Tales",
+        "made for kids"
+      ]
     }
   ]
 }
