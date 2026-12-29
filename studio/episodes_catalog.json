@@ -130,10 +130,13 @@
       "ep": 101,
       "slug": "hi_01_sunny_mil_baant_kar_khana",
       "language": "hi",
-      "status": "planned",
+      "status": "uploaded",
       "title": "\u0938\u0928\u0940 \u092d\u093e\u0932\u0942 \u0928\u0947 \u0938\u0940\u0916\u093e \u092e\u093f\u0932-\u092c\u093e\u0901\u091f \u0915\u0930 \u0916\u093e\u0928\u093e! | Sunny Bhalu Hindi Moral Story for Kids (Ages 2-6)",
       "theme": "Sharing (Hindi)",
-      "badge": "HINDI KAHANI"
+      "badge": "HINDI KAHANI",
+      "videoId": "N0aAv3b1Jl8",
+      "videoUrl": "https://www.youtube.com/watch?v=N0aAv3b1Jl8",
+      "scheduledPublishIST": "2026-12-29 06:30 PM IST"
     },
     {
       "ep": 102,

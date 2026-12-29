@@ -117,6 +117,21 @@ def draw_short_frame(item: dict, stage: str, local_t: float, gt: float, sub: str
     return img
 
 
+async def save_short_tts_retry(text: str, voice: str, rate: str, mp3_path: str):
+    alt = "hi-IN-MadhurNeural" if voice == "hi-IN-SwaraNeural" else "en-US-AvaNeural"
+    last_err = None
+    for attempt in range(4):
+        use_voice = voice if attempt < 2 else alt
+        try:
+            await edge_tts.Communicate(text, use_voice, rate=rate).save(mp3_path)
+            if os.path.exists(mp3_path) and os.path.getsize(mp3_path) > 512:
+                return
+        except Exception as e:
+            last_err = e
+            await asyncio.sleep(1.5 * (attempt + 1))
+    raise RuntimeError(f"Short TTS failed after 4 attempts: {last_err}")
+
+
 async def gen_short_tts(out_dir: str, item: dict):
     is_hi = item["language"] == "hi"
     voice = "hi-IN-SwaraNeural" if is_hi else "en-US-AnaNeural"
@@ -130,7 +145,8 @@ async def gen_short_tts(out_dir: str, item: dict):
     for key, spoken, sub, pad in parts:
         mp3 = os.path.join(out_dir, f"{key}.mp3")
         wav = os.path.join(out_dir, f"{key}.wav")
-        await edge_tts.Communicate(spoken, voice, rate=rate).save(mp3)
+        await save_short_tts_retry(spoken, voice, rate, mp3)
+        await asyncio.sleep(0.35)
         subprocess.run([FFMPEG, "-y", "-i", mp3, "-ar", str(synth.SR), "-ac", "1", "-c:a", "pcm_s16le", wav],
                        check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         with wave.open(wav, "rb") as wf:

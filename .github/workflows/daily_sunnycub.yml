@@ -17,6 +17,8 @@ jobs:
   produce-and-upload:
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    env:
+      PYTHONUTF8: "1"
 
     steps:
       - name: Checkout repository
@@ -47,6 +49,7 @@ jobs:
 
       - name: Render & upload daily YouTube Short (8:00 AM IST)
         run: |
+          set -euo pipefail
           python studio/render_short.py | tee render_short.log
           META=$(grep '^METADATA_PATH=' render_short.log | tail -n1 | cut -d= -f2-)
           if [ -n "$META" ]; then
@@ -57,6 +60,7 @@ jobs:
 
       - name: Render & upload daily English episode (4:30 PM IST / 9:00 AM weekends)
         run: |
+          set -euo pipefail
           python studio/render_daily.py --lang en | tee render_en.log
           META=$(grep '^METADATA_PATH=' render_en.log | tail -n1 | cut -d= -f2-)
           if [ -n "$META" ]; then
@@ -67,6 +71,7 @@ jobs:
 
       - name: Render & upload daily Hindi episode (6:30 PM IST)
         run: |
+          set -euo pipefail
           python studio/render_daily.py --lang hi | tee render_hi.log
           META=$(grep '^METADATA_PATH=' render_hi.log | tail -n1 | cut -d= -f2-)
           if [ -n "$META" ]; then
@@ -77,6 +82,7 @@ jobs:
 
       - name: Render & upload Weekly Sunday Compilation (10:00 AM IST Sundays)
         run: |
+          set -euo pipefail
           python studio/render_compilation.py | tee render_comp.log
           META=$(grep '^METADATA_PATH=' render_comp.log | tail -n1 | cut -d= -f2-)
           if [ -n "$META" ]; then

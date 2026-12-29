@@ -300,14 +300,40 @@ def draw_frame(stype: str, ep_num: int, badge: str, local_t: float, dur: float, 
         return img
 
 
+FALLBACK_VOICE = {
+    "hi-IN-MadhurNeural": "hi-IN-SwaraNeural",
+    "hi-IN-SwaraNeural": "hi-IN-MadhurNeural",
+    "en-US-AnaNeural": "en-US-AvaNeural",
+    "en-US-AvaNeural": "en-US-AriaNeural",
+}
+
+
+async def save_tts_with_retry(text: str, voice: str, rate: str, mp3_path: str):
+    if os.path.exists(mp3_path) and os.path.getsize(mp3_path) > 1024:
+        return
+    last_err = None
+    for attempt in range(4):
+        use_voice = voice if attempt < 2 else FALLBACK_VOICE.get(voice, voice)
+        try:
+            comm = edge_tts.Communicate(text, use_voice, rate=rate)
+            await comm.save(mp3_path)
+            if os.path.exists(mp3_path) and os.path.getsize(mp3_path) > 512:
+                return
+        except Exception as e:
+            last_err = e
+            print(f"  TTS retry {attempt + 1}/4 ({use_voice}): {e}")
+            await asyncio.sleep(1.5 * (attempt + 1))
+    raise RuntimeError(f"TTS failed after 4 attempts for {mp3_path}: {last_err}")
+
+
 async def gen_tts(ep_dir: str, scenes: list):
     clips = []
     for i, sc in enumerate(scenes):
         voice, rate = VOICES.get(sc["voice"], VOICES["narrator"])
         mp3_path = os.path.join(ep_dir, f"s{i:02d}.mp3")
         wav_path = os.path.join(ep_dir, f"s{i:02d}.wav")
-        comm = edge_tts.Communicate(sc["spoken"], voice, rate=rate)
-        await comm.save(mp3_path)
+        await save_tts_with_retry(sc["spoken"], voice, rate, mp3_path)
+        await asyncio.sleep(0.35)
         subprocess.run(
             [FFMPEG, "-y", "-i", mp3_path, "-ar", str(synth.SR), "-ac", "1", "-c:a", "pcm_s16le", wav_path],
             check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL
